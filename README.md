@@ -14,7 +14,7 @@ Building intelligent applications, automating cloud infrastructure, and engineer
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:kabeer0504@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/kabeer0504%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://github.com/1kab1">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -183,6 +183,7 @@ Cloud Computing &bull; Machine Learning &bull; DevOps &bull; Software Engineerin
 <p align="center">
 Budapest, Hungary
 </p>
+
 
 
 
