@@ -1,4 +1,4 @@
-﻿
+
 <h1 align="center">Kabeer Altamash Mahboob</h1>
 
 <h3 align="center">Cloud Engineering | Machine Learning | Data Analytics | Software Engineering</h3>
@@ -36,28 +36,6 @@ I develop projects that combine practical engineering, reproducible workflows, a
 - Experience with Power BI, SQL, Python, ETL pipelines, and automated data validation.
 - AWS Academy graduate in Cloud Foundations and Cloud Developing.
 - Based in Budapest, Hungary.
-
-## Engineering Portfolio
-
-**[Explore my personal website](https://1kab1.github.io/)**
-
-A custom React and TypeScript portfolio featuring detailed engineering case studies, architecture diagrams, authentic project screenshots, professional experience, and technical results.
-
-| Lighthouse Category | Production Score |
-|---|---:|
-| Performance | 99/100 |
-| Accessibility | 100/100 |
-| Best Practices | 100/100 |
-| SEO | 100/100 |
-
-- 16 passing automated browser tests
-- Responsive validation across six screen sizes
-- Automated accessibility testing with axe-core
-- GitHub Actions CI/CD and GitHub Pages deployment
-
-[Website](https://1kab1.github.io/) · [Source Code](https://github.com/1kab1/1kab1.github.io)
-
----
 
 ## Featured Projects
 
